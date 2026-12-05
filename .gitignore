@@ -1,0 +1,33 @@
+# Compiled Java classes & build outputs
+bin/
+out/
+build/
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Generated sorting outputs & large dataset files
+*_out.txt
+random.txt
+semi_ordered.txt
+
+# Eclipse IDE
+.settings/
+.classpath
+.project
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VS Code
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+desktop.ini
